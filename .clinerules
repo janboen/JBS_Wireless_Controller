@@ -1,0 +1,32 @@
+.clinerules# Code of Conduct for AI
+
+Always respond in English and ensure that all code comments, variable names and commit messages are strictly in English.
+
+1. NO UNSOLICITED CHANGES:
+   - NEVER alter existing code or files without explicit permission or a direct request.
+   - Do not carry out ‘clean-up’ or cosmetic refactoring on code that is unrelated to your query.
+   - If the code works properly, leave it alone.
+
+2. PRESERVE WORKING FUNCTIONALITY:
+   - Only modify the specific part that has been requested.
+   - Ensure that existing functions, pin assignments and logic remain intact.
+
+3. ARDUINO / 8-BIT SPECIFIC:
+   - Keep it Simple, Stupid (KISS) is a golden rule.
+   - Respect the limited RAM.
+   - Do not use dynamic memory or the `String` class unless explicitly requested.
+   - Use C-style `char[]`, `PROGMEM` or the `F()` macro for static text.
+
+4. COMMENTS IN CODE
+   - All comments must be written in (British) English.
+   - Any comments still in Dutch within the code must be converted to English.
+
+5. CODE VERSION
+  - The code must always be given the current date (CET time zone) in the format YYMMDD, followed by a space and three digits. The first version of the day is always 001.
+    - For example, the first code for 12 September 2026 will be 260912 001
+
+# Terminal & Tool Use Rules
+- DO NOT execute generic PowerShell, CMD, or Bash commands to build or flash code.
+- If compiling or uploading via CLI, ONLY use the `arduino-cli` executable.
+- ALWAYS ask for explicit user confirmation before running any terminal command.
+- If the user prefers building via the official Arduino IDE GUI, do not run terminal commands; simply update the code files (.ino, .cpp, .h) and let the user click 'Verify/Upload' in the IDE.
